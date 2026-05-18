@@ -1,0 +1,89 @@
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/trans/INV001/transactions"},"timestamp":"2026-05-18T09:21:34.226Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/trans/INV001/transactions"},"timestamp":"2026-05-18T09:21:34.230Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"353ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/trans/INV001/transactions"},"timestamp":"2026-05-18T09:21:34.588Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"107ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/trans/INV001/transactions"},"timestamp":"2026-05-18T09:21:34.697Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"0ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/INV001"},"timestamp":"2026-05-18T09:21:53.612Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/INV001/bankdetails"},"timestamp":"2026-05-18T09:21:53.617Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/INV001/nominee"},"timestamp":"2026-05-18T09:21:53.623Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/INV001"},"timestamp":"2026-05-18T09:21:53.627Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/INV001/bankdetails"},"timestamp":"2026-05-18T09:21:53.631Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/INV001/nominee"},"timestamp":"2026-05-18T09:21:53.636Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"406ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/INV001"},"timestamp":"2026-05-18T09:21:54.026Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"76ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/INV001"},"timestamp":"2026-05-18T09:21:54.104Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"467ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/INV001/bankdetails"},"timestamp":"2026-05-18T09:21:54.108Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"475ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/INV001/nominee"},"timestamp":"2026-05-18T09:21:54.114Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"40ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/INV001/bankdetails"},"timestamp":"2026-05-18T09:21:54.151Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"40ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/INV001/nominee"},"timestamp":"2026-05-18T09:21:54.157Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"8ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/invest/login"},"timestamp":"2026-05-18T09:43:39.676Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"316ms","ipAddress":"::1","method":"POST","os":"Windows","status":200,"url":"/login"},"timestamp":"2026-05-18T09:43:40.019Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"1ms","ipAddress":"::1","method":"OPTIONS","os":"Windows","status":204,"url":"/sip/trans/INV001/transactions"},"timestamp":"2026-05-18T09:43:40.404Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"56ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/trans/INV001/transactions"},"timestamp":"2026-05-18T09:43:40.463Z"}
+{"level":"info","message":{"browser":"Chrome","deviceType":"desktop","duration":"33ms","ipAddress":"::1","method":"GET","os":"Windows","status":304,"url":"/trans/INV001/transactions"},"timestamp":"2026-05-18T09:43:40.503Z"}
+2026-05-18T09:45:14.684Z [INFO] : OPTIONS /sip/invest/INV001 204 - 16ms
+2026-05-18T09:45:14.707Z [INFO] : OPTIONS /sip/invest/INV001/bankdetails 204 - 1ms
+2026-05-18T09:45:14.709Z [INFO] : OPTIONS /sip/invest/INV001/nominee 204 - 1ms
+2026-05-18T09:45:14.713Z [INFO] : OPTIONS /sip/invest/INV001 204 - 1ms
+2026-05-18T09:45:14.716Z [INFO] : OPTIONS /sip/invest/INV001/bankdetails 204 - 2ms
+2026-05-18T09:45:14.719Z [INFO] : OPTIONS /sip/invest/INV001/nominee 204 - 1ms
+2026-05-18T09:45:14.940Z [INFO] : GET /INV001 304 - 251ms
+2026-05-18T09:45:14.976Z [INFO] : GET /INV001/bankdetails 304 - 252ms
+2026-05-18T09:45:14.989Z [INFO] : GET /INV001 304 - 42ms
+2026-05-18T09:45:15.014Z [INFO] : GET /INV001/bankdetails 304 - 36ms
+2026-05-18T09:45:15.067Z [INFO] : GET /INV001/nominee 304 - 330ms
+2026-05-18T09:45:15.106Z [INFO] : GET /INV001/nominee 304 - 37ms
+2026-05-18T10:15:25.651Z [INFO] : GET /INV001 200 - 425ms
+2026-05-18T10:15:39.981Z [WARN] : GET /INV001/holdings 401 - 15ms
+2026-05-18T10:15:46.633Z [WARN] : GET /INV001/holdings 401 - 2ms
+2026-05-18T10:15:49.218Z [WARN] : GET /INV001/holdings 401 - 2ms
+2026-05-18T10:15:51.854Z [WARN] : GET /INV001/holdings 401 - 2ms
+2026-05-18T10:15:53.052Z [WARN] : GET /INV001/holdings 401 - 1ms
+2026-05-18T10:15:55.187Z [WARN] : GET /INV001/holdings 401 - 2ms
+2026-05-18T10:19:10.626Z [WARN] : GET /INV001/holdings 401 - 10ms
+2026-05-18T10:19:21.234Z [WARN] : GET /INV001/holdings 401 - 3ms
+2026-05-18T10:20:15.004Z [WARN] : GET /INV001/holdings 401 - 3ms
+2026-05-18T10:20:21.000Z [INFO] : GET /INV001 200 - 226ms
+2026-05-18T10:20:33.116Z [WARN] : GET /INV001/holdings 401 - 2ms
+2026-05-18T10:20:35.631Z [WARN] : GET /INV001/holdings 401 - 2ms
+2026-05-18T10:21:04.338Z [INFO] : OPTIONS /sip/invest/INV001/holdings 204 - 1ms
+2026-05-18T10:21:04.340Z [INFO] : OPTIONS /sip/invest/INV001/holdings 204 - 1ms
+2026-05-18T10:21:04.346Z [WARN] : GET /INV001/holdings 401 - 5ms
+2026-05-18T10:21:04.351Z [WARN] : GET /INV001/holdings 401 - 3ms
+2026-05-18T10:21:06.296Z [INFO] : OPTIONS /sip/trans/INV001/transactions 204 - 1ms
+2026-05-18T10:21:06.302Z [WARN] : GET /trans/INV001/transactions 401 - 3ms
+2026-05-18T10:21:06.305Z [WARN] : GET /trans/INV001/transactions 401 - 3ms
+2026-05-18T10:21:08.203Z [WARN] : GET /trans/INV001/transactions 401 - 14ms
+2026-05-18T10:21:08.212Z [WARN] : GET /trans/INV001/transactions 401 - 4ms
+2026-05-18T10:21:37.028Z [WARN] : GET /INV001/holdings 401 - 8ms
+2026-05-18T10:21:42.853Z [INFO] : OPTIONS /sip/trans/INV001/transactions 204 - 1ms
+2026-05-18T10:21:42.855Z [INFO] : OPTIONS /sip/trans/INV001/transactions 204 - 1ms
+2026-05-18T10:21:42.859Z [WARN] : GET /trans/INV001/transactions 401 - 3ms
+2026-05-18T10:21:42.866Z [WARN] : GET /trans/INV001/transactions 401 - 6ms
+2026-05-18T10:21:43.800Z [INFO] : OPTIONS /sip/invest/INV001 204 - 1ms
+2026-05-18T10:21:43.807Z [INFO] : OPTIONS /sip/invest/INV001/bankdetails 204 - 1ms
+2026-05-18T10:21:43.809Z [INFO] : OPTIONS /sip/invest/INV001/nominee 204 - 1ms
+2026-05-18T10:21:43.812Z [INFO] : OPTIONS /sip/invest/INV001/nominee 204 - 1ms
+2026-05-18T10:21:43.814Z [INFO] : OPTIONS /sip/invest/INV001/bankdetails 204 - 1ms
+2026-05-18T10:21:43.818Z [WARN] : GET /INV001/bankdetails 401 - 3ms
+2026-05-18T10:21:43.822Z [WARN] : GET /INV001/nominee 401 - 3ms
+2026-05-18T10:21:43.826Z [WARN] : GET /INV001/bankdetails 401 - 3ms
+2026-05-18T10:21:43.829Z [WARN] : GET /INV001/nominee 401 - 3ms
+2026-05-18T10:21:44.137Z [INFO] : GET /INV001 304 - 335ms
+2026-05-18T10:21:44.202Z [INFO] : GET /INV001 304 - 60ms
+2026-05-18T10:22:06.711Z [INFO] : OPTIONS /sip/invest/INV001 204 - 1ms
+2026-05-18T10:22:06.715Z [INFO] : OPTIONS /sip/invest/INV001/bankdetails 204 - 1ms
+2026-05-18T10:22:06.720Z [INFO] : OPTIONS /sip/invest/INV001/nominee 204 - 1ms
+2026-05-18T10:22:06.725Z [WARN] : GET /INV001/bankdetails 401 - 4ms
+2026-05-18T10:22:06.730Z [WARN] : GET /INV001/nominee 401 - 4ms
+2026-05-18T10:22:06.931Z [INFO] : GET /INV001 304 - 215ms
+2026-05-18T10:22:10.248Z [INFO] : OPTIONS /sip/trans/INV001/transactions 204 - 1ms
+2026-05-18T10:22:10.275Z [WARN] : GET /trans/INV001/transactions 401 - 22ms
+2026-05-18T10:22:11.523Z [INFO] : OPTIONS /sip/invest/INV001/networth 204 - 1ms
+2026-05-18T10:22:11.525Z [INFO] : OPTIONS /sip/invest/INV001/networth 204 - 1ms
+2026-05-18T10:22:11.528Z [WARN] : GET /INV001/networth 401 - 2ms
+2026-05-18T10:22:11.530Z [WARN] : GET /INV001/networth 401 - 2ms
+2026-05-18T10:22:38.051Z [WARN] : GET /INV001/holdings 401 - 1ms
+2026-05-18T10:23:45.752Z [WARN] : GET /INV001/holdings 401 - 7ms
+2026-05-18T10:23:54.089Z [WARN] : POST /sip/invest/login 401 - 2ms
+2026-05-18T10:24:42.019Z [WARN] : POST /sip/invest/login 401 - 5ms
+2026-05-18T10:26:46.528Z [INFO] : POST /login 200 - 247ms
+2026-05-18T10:27:14.062Z [INFO] : POST /login 200 - 187ms

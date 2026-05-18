@@ -1,16 +1,13 @@
 import express from "express";
-
 import cors from "cors";
-
-import client from "./utils/pgManager";
-
 import investRoutes from "./routes/investRoutes";
 import fundRoutes from "./routes/fundRoutes";
 import sipRoutes from "./routes/sipRoutes";
-
-const app = express();
-
+import { logMiddleware } from "./middleware/loggerMiddleware";
+export const app = express();
+import "./middleware/telemetry"
 app.use(express.json());
+app.use(logMiddleware)
 
 app.use(
     cors({

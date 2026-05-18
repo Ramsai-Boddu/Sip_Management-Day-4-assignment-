@@ -35,7 +35,7 @@ router.post(
 
 router.get(
     "/:id",
-    verifyInvestor,
+    // verifyInvestor,
     getInvestorDetails
 );
 
